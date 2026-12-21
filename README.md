@@ -1,13 +1,13 @@
-# ☕ Coffee Orders Dashboard (Excel Project)
+# Coffee Orders Dashboard (Excel Project)
 
-## 📌 Overview  
+## Overview  
 This project analyzes coffee order data using Microsoft Excel. 
 
-## 🧰 Tools & Features  
+## Tools & Features  
 - Excel (Pivot Tables, VLOOKUP, Slicers, Charts, Conditional Formatting)  
 - Interactive dashboard with timeline filters, product segments, and region-based insights
 
-## 📊 Key Metrics  
+## Key Metrics  
 - Total Revenue  
 - Total Orders & Customers  
 - ARPC (Average Revenue Per Customer)  
@@ -15,7 +15,7 @@ This project analyzes coffee order data using Microsoft Excel.
 - Top 10 High-Value Customers  
 - Revenue Over Time (Monthly Trend)
 
-## 💡 Key Insights  
+## Key Insights  
 - High ARPC (~$50) indicates strong customer value  
 - Revenue peaks during Q4 suggest seasonal buying and effective promotions  
 - Arabica and Liberica generate higher revenue → focus on premium coffee strategy  
@@ -23,7 +23,7 @@ This project analyzes coffee order data using Microsoft Excel.
 - Robusta underperforms → consider repositioning or reducing stock  
 - Top 10 customers have LTV > $200 → target loyalty and upsell programs
 
-## ✅ Recommendations  
+## Recommendations  
 - Focus marketing on Arabica and Liberica to maximize revenue  
 - Reassess strategy in UK; explore segmentation, branding, and messaging  
 - Invest more in Ireland as a high-efficiency market  
